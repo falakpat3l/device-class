@@ -38,6 +38,9 @@ border-radius:14px;padding:14px 16px;background:#000;line-height:1.4}
 border-right:2px solid var(--muted);transform:rotate(45deg);transition:border-color .15s}
 .opt:focus-visible::after{border-color:var(--accent)}
 @media (hover:hover){.opt:hover::after{border-color:var(--accent)}}
+.try{color:var(--muted);font-size:13px;text-align:center;margin:22px 0 10px}
+.egs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.eg{font-size:14px;padding:9px 15px;color:var(--accent);border-color:rgba(138,180,248,.35)}
 .row{display:flex;justify-content:center;gap:10px}
 .small{font-size:14px;padding:7px 16px;color:var(--muted)}
 /* Result */
@@ -63,6 +66,9 @@ font-size:52px;font-weight:700;line-height:1;color:var(--k);border:3px solid var
 border:1px solid var(--line);border-radius:12px;font:13px/1.45 "Exo 2",system-ui,sans-serif;resize:vertical}
 .manual:focus{outline:2px solid var(--accent);outline-offset:1px}
 .path-h{font-size:14px;font-weight:600;color:var(--muted);text-align:left;margin:18px 0 4px;padding-top:16px;border-top:1px solid var(--line)}
+.who{margin:0;text-align:left;font-size:14px}
+.who dt{color:var(--muted);margin-top:8px}
+.who dd{margin:0}
 .path{list-style:none;margin:0;padding:0;text-align:left;font-size:14px;counter-reset:n}
 .path li{display:grid;grid-template-columns:22px 1fr;column-gap:6px;padding:9px 0;border-bottom:1px solid #1a1a1a}
 .path li:last-child{border-bottom:0}
@@ -99,7 +105,7 @@ body{display:block;padding:0;font-size:11pt}
 main{max-width:none}
 header{margin-bottom:10px}
 h1{font-size:20pt}
-.sub,.step,.row,.info,.acts,.msg,.manual,.scale{display:none!important}
+.sub,.step,.row,.try,.egs,.info,.acts,.msg,.manual,.scale{display:none!important}
 .card{border:0;border-radius:0;padding:0;margin:0}
 .view{animation:none!important}
 .pdate{display:block;color:var(--muted);font-size:10pt;margin:0 0 10px}
@@ -107,6 +113,7 @@ h1{font-size:20pt}
 .ring{width:64px;height:64px;font-size:32px;color:#000;border:2px solid #000;background:none;box-shadow:none;margin-bottom:10px}
 .lic{margin-bottom:0}
 .path-h{margin-top:14px;padding-top:12px}
+.who{font-size:10pt}
 .path li{border-bottom-color:#ddd;padding:6px 0;break-inside:avoid}
 .note{margin-top:16px;font-size:9pt}
 a{color:#000}

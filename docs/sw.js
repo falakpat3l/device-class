@@ -6,7 +6,7 @@
 //
 // Security: only complete, plain answers from this site are saved (GET, status 200, not redirected),
 // never an error page or an answer from another site.
-var VERSION = "v2";
+var VERSION = "v3";
 var CACHE = "device-class-" + VERSION;
 var CORE = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icon.svg", "icon-192.png",
   "fonts/exo2_regular.woff2", "fonts/exo2_semibold.woff2", "fonts/exo2_bold.woff2"];

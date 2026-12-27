@@ -1,7 +1,7 @@
 {
   "name": "Device Class Finder",
   "short_name": "Device Class",
-  "description": "Answer a few plain questions to see a medical device's likely risk class (A to D) under India's Medical Device Rules, 2017.",
+  "description": "Answer a few plain questions to see a medical device's likely risk class (A to D) under India's Medical Devices Rules, 2017.",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#000000",

@@ -10,15 +10,17 @@ Device Class Finder India
 Short description (79/80):
 Find the likely risk class (A to D) of a medical device under India's MDR 2017.
 
-Full description (1062/4000):
+Full description (1162/4000):
 
-Device Class Finder answers one question: which risk class is my medical device likely to be in, under India's Medical Device Rules, 2017?
+Device Class Finder answers one question: which risk class is my medical device likely to be in, under India's Medical Devices Rules, 2017?
 
 Answer a few plain questions, one at a time, and see:
 - The likely class: A, B, C or D
 - The reason, in one line
-- Which licensing authority handles it (State or Central, CDSCO)
+- Who licenses it, made in India or imported, with the form numbers
 - Every answer you gave, so you can check them
+
+Covers medical devices and lab tests (in vitro diagnostics), with ready-made examples to try.
 
 Handy for founders, regulatory and quality teams, students and pharmacists.
 
@@ -31,7 +33,7 @@ Private by design
 - No internet permission, no account, no ads, no tracking
 - Your answers are not saved or sent anywhere
 
-The questions follow the risk based rules in the First Schedule of the Medical Device Rules, 2017, which are based on the international GHTF model.
+The questions follow the risk based rules in the First Schedule of the Medical Devices Rules, 2017, which are based on the international GHTF model.
 
 Guidance only, not regulatory advice. Always check the official rules and CDSCO's published classification lists.
 

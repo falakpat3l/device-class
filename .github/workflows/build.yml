@@ -59,6 +59,6 @@ jobs:
             gh release upload "$TAG" "$APK" "$AAB" --clobber
           else
             gh release create "$TAG" "$APK" "$AAB" --prerelease --title "Device Class $TAG" \
-              --notes "Test build for Android. Web version: https://falakpat3l.github.io/device-class/" \
+              --notes "Test build for Android. Web version: https://falakpatel.com/device-class/" \
               --target "$GITHUB_SHA"
           fi
